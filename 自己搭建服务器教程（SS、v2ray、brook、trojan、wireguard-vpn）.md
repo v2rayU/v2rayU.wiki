@@ -27,6 +27,6 @@ Linux客户端[Qv2ray](https://github.com/lhy0403/Qv2ray/releases)
 
 安卓客户端v2rayU:[下载](https://play.google.com/store/apps/details?id=cn.proandroid.v2rayu)
 
-iOS：[v2rayU](https://apps.apple.com/us/app/v2rayu/id1569046443) [v2rayU账户](https://apps.apple.com/us/app/v2rayu/id1569046443)
+iOS：[v2rayU](https://apps.apple.com/us/app/v2rayu/id1569046443) [v2rayU账户](https://apps.apple.com/app/v2rayu/id1569046443)
 
 使用方法参考[v2ray各平台图文使用教程](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%90%84%E5%B9%B3%E5%8F%B0%E5%9B%BE%E6%96%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
